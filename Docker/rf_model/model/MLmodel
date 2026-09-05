@@ -1,0 +1,23 @@
+artifact_path: "file:c:/Users/USER/Desktop/\uD3EC\uD2B8\uD3F4\uB9AC\uC624/modeling/stock/samsung_electronics/mlruns/1/models/m-742923fd09aa47578d98bd265f03af46/artifacts"
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.13
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-742923fd09aa47578d98bd265f03af46
+model_size_bytes: 2189401
+model_uuid: m-742923fd09aa47578d98bd265f03af46
+prompts: null
+run_id: ebad898a07344ee7a0c1ab1307012795
+utc_time_created: '2026-08-29 09:13:22.164268'
