@@ -8,7 +8,7 @@
 > 세부 EDA 과정, 이상치 탐지 결과, 파생변수 비교 실험, 도커 API 구조 상세 내용은 [docs/DETAILED_ANALYSIS.md](docs/DETAILED_ANALYSIS.md) 참고
 
 ---
-## FastAPI 체험 가능 (무료 서버라 첫 접속 시 1분 정도 걸릴 수 있음)
+~~## FastAPI 체험 가능 (무료 서버라 첫 접속 시 1분 정도 걸릴 수 있음)~~ (저작권 문제로 도커 폴더에 df 파일 삭제로 인한 체험 불가)
 - 링크: [API 직접 테스트 해보기](https://samsung-electronics-stock.onrender.com/docs) 
 - 입력변수는 브라우저 창 맨 아래에 'Input'을 참고 바랍니다. 
 - 데이터 변수 뜻은  docs의 input 부분과 README에 '주요변수' 섹션에 적혀 있습니다. 
